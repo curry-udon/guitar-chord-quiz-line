@@ -10,7 +10,7 @@
     "api:dev": "npm --prefix backend run dev"
   },
   "dependencies": {
-    "@line/liff": "^2.25.1"
+    "@line/liff": "^2.31.1"
   },
   "devDependencies": {
     "vite": "^5.4.11"
